@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virgil Abloh | A Creative Legacy</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f4f0;
+            color: #171717;
+            line-height: 1.7;
+        }
+
+        header {
+            min-height: 85vh;
+            background:
+                linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.65)),
+                url("https://data2.nssmag.com/images/galleries/44130/abloh-bio-cover.webp")
+                center 35% / cover no-repeat;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 70px 10%;
+        }
+
+        .tag {
+            color: #ff5722;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: clamp(55px, 10vw, 115px);
+            line-height: .95;
+            text-transform: uppercase;
+            letter-spacing: -5px;
+        }
+
+        header p {
+            font-size: 20px;
+            letter-spacing: 3px;
+            margin-top: 20px;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 80px 25px;
+        }
+
+        section {
+            margin-bottom: 70px;
+        }
+
+        h2 {
+            font-size: 36px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            letter-spacing: -1px;
+        }
+
+        h2::after {
+            content: "";
+            display: block;
+            width: 55px;
+            height: 5px;
+            background: #ff5722;
+            margin-top: 12px;
+        }
+
+        p {
+            color: #555;
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        .portrait {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            object-position: center;
+            filter: grayscale(100%);
+        }
+
+        .intro h2 {
+            font-size: 40px;
+        }
+
+        .timeline {
+            border-left: 3px solid #ff5722;
+            padding-left: 30px;
+            margin-left: 10px;
+        }
+
+        .event {
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .event::before {
+            content: "";
+            width: 13px;
+            height: 13px;
+            background: #ff5722;
+            border-radius: 50%;
+            position: absolute;
+            left: -38px;
+            top: 9px;
+        }
+
+        .event h3 {
+            font-size: 23px;
+            margin-bottom: 5px;
+        }
+
+        .event strong {
+            color: #ff5722;
+        }
+
+        .legacy {
+            background: #171717;
+            color: white;
+            padding: 65px 45px;
+        }
+
+        .legacy p {
+            color: #ccc;
+        }
+
+        .legacy h2 {
+            color: white;
+        }
+
+        .quote {
+            text-align: center;
+            padding: 75px 25px;
+            background: #ff5722;
+            color: white;
+        }
+
+        .quote blockquote {
+            font-size: clamp(30px, 5vw, 55px);
+            font-weight: bold;
+            line-height: 1.2;
+            text-transform: uppercase;
+        }
+
+        .quote p {
+            color: white;
+            margin-top: 20px;
+        }
+
+        .links ul {
+            list-style: none;
+        }
+
+        .links li {
+            margin: 15px 0;
+        }
+
+        .links a {
+            color: #171717;
+            font-size: 19px;
+            font-weight: bold;
+            text-decoration: none;
+            border-bottom: 2px solid #ff5722;
+            padding-bottom: 4px;
+        }
+
+        .links a:hover {
+            color: #ff5722;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer p {
+            color: #aaa;
+            font-size: 14px;
+            margin: 5px;
+        }
+
+        .footer-title {
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                min-height: 70vh;
+                padding: 40px 7%;
+            }
+
+            header h1 {
+                letter-spacing: -2px;
+            }
+
+            header p {
+                font-size: 14px;
+            }
+
+            .intro {
+                grid-template-columns: 1fr;
+            }
+
+            .portrait {
+                height: 330px;
+            }
+
+            .container {
+                padding: 55px 22px;
+            }
+
+            .legacy {
+                padding: 45px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="tag">A Tribute to a Visionary</div>
+        <h1>Virgil<br>Abloh.</h1>
+        <p>Designer. Artist. Innovator.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <img
+                src="https://data2.nssmag.com/images/galleries/44130/abloh-bio-cover.webp"
+                alt="Virgil Abloh"
+                class="portrait"
+            >
+
+            <div>
+                <div class="tag">1980 — 2021</div>
+                <h2>A Creative Visionary</h2>
+                <p>
+                    Virgil Abloh was an American fashion designer,
+                    artist, and entrepreneur who transformed
+                    fashion, streetwear, and contemporary culture.
+                </p>
+                <p>
+                    Known for combining art, music, architecture,
+                    and fashion, he challenged traditional ideas
+                    about creativity and changed the way the world
+                    viewed luxury fashion.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Early Life</h2>
+            <p>
+                Born on September 30, 1980, in Rockford, Illinois,
+                Virgil Abloh developed an interest in creativity
+                and design at an early age.
+            </p>
+            <p>
+                He studied civil engineering at the University
+                of Wisconsin-Madison before earning a master's
+                degree in architecture from the Illinois
+                Institute of Technology. His architectural
+                background later influenced his experimental
+                approach to fashion and design.
+            </p>
+        </section>
+
+        <section>
+            <h2>Major Achievements</h2>
+
+            <div class="timeline">
+
+                <div class="event">
+                    <h3><strong>2012</strong> — Pyrex Vision</h3>
+                    <p>
+                        Founded Pyrex Vision, experimenting with
+                        streetwear, art, and fashion.
+                    </p>
+                </div>
+
+                <div class="event">
+                    <h3><strong>2013</strong> — Off-White</h3>
+                    <p>
+                        Launched Off-White, bringing together
+                        streetwear and luxury fashion.
+                    </p>
+                </div>
+
+                <div class="event">
+                    <h3><strong>2018</strong> — Louis Vuitton</h3>
+                    <p>
+                        Became artistic director of Louis Vuitton's
+                        menswear collection, making history as one
+                        of the first Black designers to lead the
+                        house's menswear creative direction.
+                    </p>
+                </div>
+
+                <div class="event">
+                    <h3><strong>2019</strong> — TIME 100</h3>
+                    <p>
+                        Named one of TIME magazine's 100 most
+                        influential people in the world.
+                    </p>
+                </div>
+
+                <div class="event">
+                    <h3><strong>2021</strong> — An Enduring Legacy</h3>
+                    <p>
+                        Passed away on November 28, 2021, but
+                        left behind an extraordinary influence
+                        on fashion, art, and culture.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="legacy">
+            <div class="tag">Beyond Fashion</div>
+            <h2>His Legacy</h2>
+            <p>
+                Virgil Abloh broke barriers in the fashion
+                industry and inspired a new generation to
+                challenge creative boundaries.
+            </p>
+            <p>
+                His work demonstrated that fashion could be
+                more than clothing. It could be art, architecture,
+                culture, and a form of storytelling.
+            </p>
+            <p>
+                His impact continues to inspire designers,
+                artists, musicians, and dreamers around
+                the world.
+            </p>
+        </section>
+
+    </main>
+
+    <section class="quote">
+        <blockquote>
+            "You can do it too."
+        </blockquote>
+        <p>— A message of possibility and creativity</p>
+    </section>
+
+    <main class="container">
+        <section class="links">
+            <h2>Explore His World</h2>
+            <p>
+                Discover more about Virgil Abloh's work
+                and creative influence.
+            </p>
+
+            <ul>
+                <li>
+                    <a href="https://www.off---white.com/"
+                       target="_blank" rel="noopener noreferrer">
+                        Explore Off-White →
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.louisvuitton.com/"
+                       target="_blank" rel="noopener noreferrer">
+                        Explore Louis Vuitton →
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-title">Virgil Abloh</div>
+        <p>1980 – 2021</p>
+        <p>Forever inspiring creativity and breaking boundaries.</p>
+    </footer>
+
+</body>
+</html>
